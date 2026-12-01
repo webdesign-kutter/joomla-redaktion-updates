@@ -5,16 +5,16 @@
         <description>Redaktions-Dashboard fuer Editoren und Autoren</description>
         <element>pkg_redaktion</element>
         <type>package</type>
-        <version>1.5.0</version>
+        <version>1.5.1</version>
         <client>site</client>
         <tags>
             <tag>stable</tag>
         </tags>
         <infourl title="Redaktion">https://github.com/webdesign-kutter/joomla-redaktion-updates</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/joomla-redaktion-updates/main/pkg_redaktion_1.5.0.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/joomla-redaktion-updates/main/pkg_redaktion_1.5.1.zip</downloadurl>
         </downloads>
-        <sha256>0f27d021b10112a4fb35bc7797a9d6a4ca686011e1535bc61f96b1131f590b0e</sha256>
+        <sha256>88d2b4a3265b5242e0bc09e6fc01f664e3db027c61068ad93ae256f640ab8689</sha256>
         <maintainer>Webdesign Kutter</maintainer>
         <targetplatform name="joomla" version="6.*"/>
         <php_minimum>8.3</php_minimum>
