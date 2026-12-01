@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>Redaktion</name>
+        <description>Redaktions-Dashboard fuer Editoren und Autoren</description>
+        <element>pkg_redaktion</element>
+        <type>package</type>
+        <version>1.4.0</version>
+        <client>site</client>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <infourl title="Redaktion">https://github.com/webdesign-kutter/joomla-redaktion-updates</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/joomla-redaktion-updates/main/pkg_redaktion_1.4.0.zip</downloadurl>
+        </downloads>
+        <sha256>bb0cd4e5136b89772658665c4c9eb3ca99914442e85f6c6f27b413d32a08a2d0</sha256>
+        <maintainer>Webdesign Kutter</maintainer>
+        <targetplatform name="joomla" version="6.*"/>
+        <php_minimum>8.3</php_minimum>
+    </update>
+</updates>
